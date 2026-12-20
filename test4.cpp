@@ -1,0 +1,1 @@
+ngu __DECIMAL_DIG__
